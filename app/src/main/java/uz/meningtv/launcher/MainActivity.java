@@ -78,7 +78,9 @@ public class MainActivity extends Activity {
         root.setBackgroundColor(Color.parseColor("#0D1B2A"));
 
         bgImage = new ImageView(this);
-        bgImage.setScaleType(ImageView.ScaleType.CENTER_CROP);
+        bgImage.setScaleType(ImageView.ScaleType.CENTER_CROP);bgImage.setImageResource(R.drawable.bg_nature);
+        
+        
         root.addView(bgImage, new FrameLayout.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT,
             ViewGroup.LayoutParams.MATCH_PARENT
